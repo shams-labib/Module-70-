@@ -30,7 +30,9 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col">
         <header className="px-5 py-2 flex items-center justify-between gap-5 bg-stone-800">
-          <img src="/logo.jpg" alt="" className="w-[80px] rounded-full" />
+          <Link href={"/"}>
+            <img src="/logo.jpg" alt="" className="w-[80px] rounded-full" />
+          </Link>
           <div className="space-x-5">
             <Link href={"/foods"} className="btn">
               Foods
