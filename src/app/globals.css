@@ -24,3 +24,7 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.btn {
+  @apply px-5 py-2 bg-white hover:bg-blue-700 hover:transition-all duration-300 rounded-2xl text-black font-bold;
+}
