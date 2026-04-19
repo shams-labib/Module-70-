@@ -1,6 +1,7 @@
 import React from "react";
 
 const Loading = () => {
+  // Loading skeleton
   return (
     <div className="max-w-6xl mx-auto p-4 md:p-8 animate-pulse">
       {/* Back Button Skeleton */}
