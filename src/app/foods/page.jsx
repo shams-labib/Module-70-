@@ -3,6 +3,7 @@ import FoodCard from "../../components/cards/FoodCard";
 import { resolve } from "node:dns";
 import CartItems from "./CartItems";
 import InputSearch from "../../components/InputSearch/InputSearch";
+import style from "./foods.module.css";
 const getFoods = async (search) => {
   const res = await fetch(
     `https://taxi-kitchen-api.vercel.app/api/v1/foods/random?search=${search}`,
@@ -18,7 +19,7 @@ const FoodPage = async ({ searchParams }) => {
 
   return (
     <div>
-      <h1 className="text-4xl font-bold">
+      <h1 className={`text-4xl font-bold ${style.bgRed}`}>
         Total <span className="text-yellow-500">{foods.length}</span> Found Dada
       </h1>
       <InputSearch />
