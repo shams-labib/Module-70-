@@ -24,6 +24,7 @@ const ReviewCard = ({ reviews }) => {
             alt={user}
             className="w-12 h-12 rounded-full border-2 border-orange-100 object-cover"
           />
+
           <div>
             <h3 className="font-bold text-gray-800 leading-tight">{user}</h3>
             <p className="text-xs text-gray-500">{formattedDate}</p>
