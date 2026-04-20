@@ -12,6 +12,7 @@ const getFoods = async (search) => {
   await new Promise((resolve) => setTimeout(resolve, 1000));
   return data.foods || [];
 };
+// Hello
 
 const FoodPage = async ({ searchParams }) => {
   const { search = "" } = await searchParams;
